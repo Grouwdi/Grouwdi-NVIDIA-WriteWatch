@@ -1,5 +1,14 @@
 # NV Write Watch
 
+> [!WARNING]
+> **Microsoft Defender or SmartScreen may flag this app as a virus or threat. This is a false positive.**
+>
+> NV Write Watch is new and not yet code-signed. Antivirus tools often flag unsigned apps that read other processes' activity or add themselves to Windows startup, even when they're harmless. The app contains no malware: it only reads the NVIDIA Display Container's write counter and shows alerts. It doesn't connect to the internet or collect any data (the only web link is the Twitch credit, which opens in your browser when you click it).
+>
+> **All of the source code is in this repo,** so you can read every line yourself, or build the exe on your own PC with `build.cmd` instead of downloading it.
+>
+> **If Defender blocks it:** open Windows Security → Virus & threat protection → **Protection history**, select the NvWriteWatch entry, then choose **Actions → Allow on device**. If SmartScreen shows "Windows protected your PC", click **More info → Run anyway**. Please don't turn off Defender to run this or any other app.
+
 A small Windows tray app that warns you if the NVIDIA display driver starts hammering your SSD with writes.
 
 ![NV Write Watch, normal state](screenshots/main-normal.png)
